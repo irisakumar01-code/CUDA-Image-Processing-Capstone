@@ -1,0 +1,6 @@
+main
+blur
+*.o
+*.out
+.ipynb_checkpoints/
+__pycache__/
